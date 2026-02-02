@@ -1,0 +1,20 @@
+2026-02-02 15:12:40,293 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-02 15:26:26,143 ERROR Topic modeling failed
+Traceback (most recent call last):
+  File "/Users/kirti/Desktop/VS work/Microsoft/topicmodel/model.py", line 18, in fit_predict
+    clusters = self.model.fit_predict(X)
+  File "/Users/kirti/Desktop/VS work/Microsoft/test/lib/python3.10/site-packages/sklearn/cluster/_kmeans.py", line 1064, in fit_predict
+    return self.fit(X, sample_weight=sample_weight).labels_
+  File "/Users/kirti/Desktop/VS work/Microsoft/test/lib/python3.10/site-packages/sklearn/base.py", line 1365, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File "/Users/kirti/Desktop/VS work/Microsoft/test/lib/python3.10/site-packages/sklearn/cluster/_kmeans.py", line 1464, in fit
+    self._check_params_vs_input(X)
+  File "/Users/kirti/Desktop/VS work/Microsoft/test/lib/python3.10/site-packages/sklearn/cluster/_kmeans.py", line 1404, in _check_params_vs_input
+    super()._check_params_vs_input(X, default_n_init=10)
+  File "/Users/kirti/Desktop/VS work/Microsoft/test/lib/python3.10/site-packages/sklearn/cluster/_kmeans.py", line 871, in _check_params_vs_input
+    raise ValueError(
+ValueError: n_samples=5 should be >= n_clusters=8.
+2026-02-02 15:27:46,970 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-02 15:34:13,353 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-02 15:41:16,127 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-02 15:52:43,780 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
