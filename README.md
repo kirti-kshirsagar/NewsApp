@@ -55,3 +55,20 @@ Add features like searching, filtering by time or publisher, or letting users �
 
 ### Add Monitoring:
 I’d build in checks and dashboards to make sure everything’s running smoothly and to catch issues early.
+
+## UI:
+
+<img width="1450" height="1011" alt="Screenshot 2026-02-02 at 4 16 21 PM" src="https://github.com/user-attachments/assets/ae4d503e-33e1-49da-bbaa-4fca36bfd51a" />
+
+<img width="1379" height="990" alt="Screenshot 2026-02-02 at 4 19 27 PM" src="https://github.com/user-attachments/assets/fbbf32a5-2653-4672-ad5d-b2ed258a8e8e" />
+
+<img width="844" height="980" alt="Screenshot 2026-02-02 at 4 19 38 PM" src="https://github.com/user-attachments/assets/3402a9e9-7bbb-49dc-b232-0bec297f4a32" />
+
+
+
+
+
+
+
+
+
